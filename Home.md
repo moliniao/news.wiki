@@ -1,9 +1,9 @@
 ## 前端新知识同步目的 ##
-为了让团队的同学可以及时的获取到技术动向，把握技术前沿
+为了让团队的每个同学可以及时的获取到业界技术动向，把握技术前沿
 
 ## 前端新知识同步机制 ##
 
-### 新知识传播 ###
+### 新知识传播周期 ###
 
 1. 每两周同步一次
 
@@ -19,10 +19,19 @@
 1. 前端两周内新技术汇总（旧技术的创新）
 1. 前端两周内与产品、架构相关文章
 
-
-### 新知识获取网站 ###
-待zhuoyingmo收集补充
-
 ### 知识人力需求 ###
 1. 每两个新人每两周轮值一次，收集文章并且提供短评
-2. 收集后先发技术评审会进行评审后才最终发布
+2、收集后同步到传播方式中，经过审阅后发出
+
+### 新知识获取网站 ###
+http://2016.qconbeijing.com/
+https://code.facebook.com/
+https://www.smashingmagazine.com/
+http://readwrite.com/
+http://www.jianshu.com/
+http://www.cnblogs.com/
+http://www.freebuf.com/
+https://www.zhihu.com
+https://github.com/
+http://www.oschina.net/
+待补充
