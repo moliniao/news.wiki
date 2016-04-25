@@ -24,7 +24,7 @@
 2、收集后同步到传播方式中，经过审阅后发出
 
 #### 新知识获取网站 ####
-http://2016.qconbeijing.com/
+http://2016.qconbeijing.com/ <br/>
 https://code.facebook.com/
 https://www.smashingmagazine.com/
 http://readwrite.com/
