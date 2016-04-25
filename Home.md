@@ -25,13 +25,13 @@
 
 #### 新知识获取网站 ####
 http://2016.qconbeijing.com/ <br/>
-https://code.facebook.com/
-https://www.smashingmagazine.com/
-http://readwrite.com/
-http://www.jianshu.com/
-http://www.cnblogs.com/
-http://www.freebuf.com/
-https://www.zhihu.com
-https://github.com/
-http://www.oschina.net/
+https://code.facebook.com/ <br/>
+https://www.smashingmagazine.com/ <br/>
+http://readwrite.com/ <br/>
+http://www.jianshu.com/ <br/>
+http://www.cnblogs.com/ <br/>
+http://www.freebuf.com/ <br/>
+https://www.zhihu.com <br/>
+https://github.com/ <br/>
+http://www.oschina.net/ <br/>
 待补充
